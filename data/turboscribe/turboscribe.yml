@@ -1,0 +1,40 @@
+name: TurboScribe
+description: TurboScribe converts audio and video to accurate text in seconds
+  using AI. It emphasizes efficiency, accuracy, a user-friendly interface, and
+  multi-language support for transcription tasks.
+source_url: https://turboscribe.ai/
+category: Transcription
+tags:
+  - AI-Powered
+  - Multi-Language
+  - Freemium
+featured: false
+markdown: >-
+  ## Overview
+
+
+  TurboScribe is an AI-powered transcription service that converts audio and
+  video files into accurate text quickly.
+
+
+  ## Key Features
+
+
+  - Efficiency - fast transcription turnaround
+
+  - Accuracy - AI-driven speech recognition
+
+  - User-Friendly Interface
+
+  - Multi-Language Support
+
+
+  ## Pricing Model
+
+
+  Freemium model with free and paid tiers.
+brand: TurboScribe
+brand_logo_url: https://turboscribe.ai/logo.svg
+images:
+  - https://turboscribe.ai/logo.svg
+updated_at: 2026-11-29 00:18

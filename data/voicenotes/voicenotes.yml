@@ -1,0 +1,53 @@
+name: Voicenotes
+description: Multi-device transcription app available across 7 platforms
+  including smartwatch. Features Ask AI for querying transcribed notes, AI
+  summaries, and native integrations with Todoist, Notion, and OpenClaw. Can
+  join Zoom, Meet, and Teams meetings as a bot.
+source_url: https://voicenotes.com/
+category: Transcription
+tags:
+  - AI-Powered
+  - Freemium
+  - Multi-platform
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Voicenotes is a multi-device transcription and voice notes app that syncs
+  across web, Windows, Mac, iOS, Android, watchOS, and Wear OS. It converts
+  speech to text, generates AI summaries, and lets users chat with their notes
+  using the Ask AI feature.
+
+
+  ## Features
+
+
+  - Available on 7 platforms including smartwatch
+
+  - Can join Zoom, Meet, and Teams meetings as a bot
+
+  - AI summary of core topics
+
+  - Ask AI feature to chat with all transcribed notes
+
+  - Repurpose notes into meeting reports, blog posts, or tweets
+
+  - Native integrations with Todoist, Notion, and OpenClaw
+
+  - Zapier integration for automated workflows
+
+  - Suggests similar past voice notes for connected ideas
+
+
+  ## Pricing
+
+
+  - Free plan available (limits undisclosed)
+
+  - Pro: $9/user/month for unlimited use
+brand: Voicenotes
+brand_logo_url: https://voicenotes.com/static/images/voicenotes-logo.svg
+images:
+  - https://voicenotes.com/static/images/voicenotes-og-image.png
+updated_at: 2026-11-29 00:18

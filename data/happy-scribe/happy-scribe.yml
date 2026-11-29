@@ -1,0 +1,42 @@
+name: Happy Scribe
+description: Happy Scribe automatically transcribes interviews and other audio
+  content into text. It supports multiple languages, offers high accuracy, a
+  user-friendly interface, and collaboration features for teams working with
+  transcripts.
+source_url: https://www.happyscribe.com/
+category: Transcription
+tags:
+  - AI-Powered
+  - Multi-Language
+  - Collaboration
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Happy Scribe is a transcription service that automatically converts audio and
+  video into editable, searchable text. It is designed for journalists,
+  researchers, and teams conducting interviews.
+
+
+  ## Key Features
+
+
+  - High Accuracy transcription
+
+  - Multiple Language Support
+
+  - User-Friendly Interface
+
+  - Collaboration Features for team workflows
+
+
+  ## Pricing Model
+
+
+  Paid service with transcription plans based on usage.
+brand: Happy Scribe
+brand_logo_url: https://www.happyscribe.com/static/logo.svg
+images:
+  - https://www.happyscribe.com/static/logo.svg
+updated_at: 2026-11-29 00:18

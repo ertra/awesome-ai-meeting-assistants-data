@@ -1,0 +1,41 @@
+name: superwhisper
+description: superwhisper is an extremely accurate, AI-powered voice-to-text
+  application for macOS. It enables users to speak naturally and write up to 4x
+  faster across every app, with advanced AI capabilities and real-time
+  processing.
+source_url: https://superwhisper.com/
+category: Transcription
+tags:
+  - AI-Powered
+  - macOS
+  - Real-Time
+featured: false
+markdown: >-
+  ## Overview
+
+
+  superwhisper is a voice-to-text application designed for macOS that uses AI to
+  convert speech into text in real time across any application.
+
+
+  ## Key Features
+
+
+  - Advanced AI Capabilities - high-accuracy speech recognition
+
+  - User-Friendly Interface
+
+  - Customizable Settings
+
+  - Real-Time Processing - write up to 4x faster across every app
+
+
+  ## Pricing Model
+
+
+  Paid application for macOS with a free trial available.
+brand: superwhisper
+brand_logo_url: https://superwhisper.com/logo.svg
+images:
+  - https://superwhisper.com/logo.svg
+updated_at: 2026-11-29 00:18

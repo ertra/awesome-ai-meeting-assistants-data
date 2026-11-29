@@ -1,0 +1,42 @@
+name: Trint
+description: Trint transcribes spoken words from video and audio files into
+  text. It offers accurate transcriptions, a user-friendly interface,
+  integration capabilities, and real-time collaboration for editorial and media
+  teams.
+source_url: https://trint.com/
+category: Transcription
+tags:
+  - AI-Powered
+  - Real-Time Collaboration
+  - Media
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Trint is an automated transcription platform that converts spoken words from
+  video and audio files into searchable, editable text. It is widely used by
+  journalists, media organizations, and content creators.
+
+
+  ## Key Features
+
+
+  - Accurate Transcriptions - speech-to-text conversion for audio and video
+
+  - User-Friendly Interface - easy-to-use editor for reviewing transcripts
+
+  - Integration Capabilities - connects with publishing and editing workflows
+
+  - Real-Time Collaboration - multiple users can work on transcripts together
+
+
+  ## Pricing Model
+
+
+  Paid service with subscription plans for individuals and teams.
+brand: Trint
+brand_logo_url: https://trint.com/assets/images/trint-logo.svg
+images:
+  - https://trint.com/assets/images/trint-logo.svg
+updated_at: 2026-11-29 00:18

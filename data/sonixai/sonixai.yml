@@ -1,0 +1,41 @@
+name: Sonix.ai
+description: Sonix.ai automatically converts audio and video to text in minutes.
+  It provides accuracy, speed, multi-language support, and a user-friendly
+  interface for automated transcription.
+source_url: https://sonix.ai/
+category: Transcription
+tags:
+  - AI-Powered
+  - Multi-Language
+  - Freemium
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Sonix.ai is an automated transcription platform that converts audio and video
+  files into text using AI-powered speech recognition.
+
+
+  ## Key Features
+
+
+  - Accuracy - high-precision automated transcription
+
+  - Speed - converts audio and video to text in minutes
+
+  - Multi-language Support - transcribes in multiple languages
+
+  - User-Friendly Interface
+
+
+  ## Pricing Model
+
+
+  Freemium model with free transcription minutes and paid plans for additional
+  usage.
+brand: Sonix
+brand_logo_url: https://sonix.ai/static/images/sonix-logo.svg
+images:
+  - https://sonix.ai/static/images/sonix-logo.svg
+updated_at: 2026-11-29 00:18
