@@ -1,52 +1,82 @@
 - id: ai-powered
-  name: "AI-Powered"
+  name: AI Powered
 - id: freemium
-  name: "Freemium"
+  name: Freemium
 - id: free-plan
-  name: "Free Plan"
+  name: Free Plan
 - id: api
-  name: "API"
+  name: API
 - id: transcription
-  name: "Transcription"
+  name: Transcription
 - id: sales
-  name: "Sales"
+  name: Sales
 - id: crm
-  name: "CRM"
+  name: CRM
 - id: paid
-  name: "Paid"
+  name: Paid
 - id: local
-  name: "Local"
+  name: Local
 - id: macos
-  name: "macOS"
+  name: MacOS
 - id: video-conferencing
-  name: "Video Conferencing"
+  name: Video Conferencing
 - id: engagement-analytics
-  name: "Engagement Analytics"
+  name: Engagement Analytics
 - id: enterprise
-  name: "Enterprise"
+  name: Enterprise
 - id: noise-cancellation
-  name: "Noise Cancellation"
+  name: Noise Cancellation
 - id: cloud
-  name: "Cloud"
+  name: Cloud
 - id: meeting-bot
-  name: "Meeting Bot"
+  name: Meeting Bot
 - id: open-source
-  name: "Open Source"
+  name: Open Source
 - id: self-hosted
-  name: "Self-Hosted"
+  name: Self Hosted
 - id: hardware
-  name: "Hardware"
+  name: Hardware
 - id: voice-recorder
-  name: "Voice Recorder"
+  name: Voice Recorder
 - id: conversation-intelligence
-  name: "Conversation Intelligence"
+  name: Conversation Intelligence
 - id: meeting-minutes
-  name: "Meeting Minutes"
+  name: Meeting Minutes
 - id: meeting-management
-  name: "Meeting Management"
+  name: Meeting Management
 - id: action-items
-  name: "Action Items"
+  name: Action Items
 - id: browser-extension
-  name: "Browser Extension"
+  name: Browser Extension
 - id: speech-to-text
-  name: "Speech-to-Text"
+  name: Speech-to-Text
+- id: pay-as-you-go
+  name: Pay As You Go
+- id: scheduling
+  name: Scheduling
+- id: video-editing
+  name: Video Editing
+- id: multi-language
+  name: Multi Language
+- id: collaboration
+  name: Collaboration
+- id: voice-agents
+  name: Voice Agents
+- id: integrations
+  name: Integrations
+- id: podcasting
+  name: Podcasting
+- id: real-time
+  name: Real Time
+- id: real-time-collaboration
+  name: Real Time Collaboration
+- id: media
+  name: Media
+- id: apache-20
+  name: Apache 2.0
+- id: air-gapped
+  name: Air Gapped
+- id: multi-platform
+  name: Multi Platform
+- id: voice-typing
+  name: Voice Typing

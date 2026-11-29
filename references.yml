@@ -1,14 +1,77 @@
-- url: "https://zapier.com/blog/best-ai-meeting-assistant/"
-  title: "Zapier — The 11 best AI meeting assistants in 2026"
-- url: "https://zapier.com/blog/best-transcription-apps/"
-  title: "Zapier — The best transcription software in 2026"
-- url: "https://www.futurepedia.io/ai-tools/transcriber"
-  title: "Futurepedia — Transcriber"
-- url: "https://www.saashub.com/best-transcription-software"
-  title: "SaaSHub — Transcription"
-- url: "https://raw.githubusercontent.com/ishandutta2007/Awesome-AI-Meeting-Notes/HEAD/README.md"
-  title: "GitHub list — ishandutta2007/Awesome-AI-Meeting-Notes (16★)"
-- url: "https://github.com/topics/meeting-notes"
-  title: "GitHub topic — `meeting-notes` (1,311 repos)"
-- url: "https://github.com/topics/meeting-assistant"
-  title: "GitHub topic — `meeting-assistant` (422 repos)"
+- url: https://github.com/topics/meeting-assistant
+  title: GitHub topic — `meeting-assistant` (422 repos)
+  normalized_url: https://github.com/topics/meeting-assistant
+- url: https://github.com/topics/meeting-notes
+  title: GitHub topic — `meeting-notes` (1,311 repos)
+  normalized_url: https://github.com/topics/meeting-notes
+- url: https://github.com/vexa-ai/vexa
+  normalized_url: https://github.com/vexa-ai/vexa
+  first_seen_at: 2026-11-29T00:16:26.827Z
+  last_attempted_at: 2026-11-29T00:16:26.827Z
+  last_success_at: 2026-11-29T00:16:26.827Z
+  status: success
+  items_created: 1
+  pipeline: agent-pipeline
+- url: https://github.com/Zackriya-Solutions/meetily
+  normalized_url: https://github.com/Zackriya-Solutions/meetily
+  first_seen_at: 2026-11-29T00:15:31.779Z
+  last_attempted_at: 2026-11-29T00:15:31.779Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://github.com/Zackriya-Solutions/meetily"
+- url: https://meetily.ai
+  normalized_url: https://meetily.ai/
+  first_seen_at: 2026-11-29T00:15:58.562Z
+  last_attempted_at: 2026-11-29T00:15:58.562Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://meetily.ai"
+- url: https://raw.githubusercontent.com/ishandutta2007/Awesome-AI-Meeting-Notes/HEAD/README.md
+  normalized_url: https://raw.githubusercontent.com/ishandutta2007/Awesome-AI-Meeting-Notes/HEAD/README.md
+  first_seen_at: 2026-11-29T00:15:00.130Z
+  last_attempted_at: 2026-11-29T00:15:00.130Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Tavily
+  error: "No items retrieved from URL:
+    https://raw.githubusercontent.com/ishandutta2007/Awesome-AI-Meeting-Notes/H\
+    EAD/README.md"
+- url: https://www.futurepedia.io/ai-tools/transcriber
+  normalized_url: https://www.futurepedia.io/ai-tools/transcriber
+  first_seen_at: 2026-11-29T00:13:14.968Z
+  last_attempted_at: 2026-11-29T00:13:14.968Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL:
+    https://www.futurepedia.io/ai-tools/transcriber"
+- url: https://www.saashub.com/best-transcription-software
+  normalized_url: https://www.saashub.com/best-transcription-software
+  first_seen_at: 2026-11-29T00:14:17.778Z
+  last_attempted_at: 2026-11-29T00:14:17.778Z
+  last_success_at: 2026-11-29T00:14:17.778Z
+  status: success
+  items_created: 6
+  pipeline: agent-pipeline
+- url: https://zapier.com/blog/best-ai-meeting-assistant/
+  normalized_url: https://zapier.com/blog/best-ai-meeting-assistant
+  first_seen_at: 2026-11-29T00:12:14.120Z
+  last_attempted_at: 2026-11-29T00:12:14.120Z
+  last_success_at: 2026-11-29T00:12:14.120Z
+  status: success
+  items_created: 3
+  pipeline: agent-pipeline
+- url: https://zapier.com/blog/best-transcription-apps/
+  normalized_url: https://zapier.com/blog/best-transcription-apps
+  first_seen_at: 2026-11-29T00:12:58.838Z
+  last_attempted_at: 2026-11-29T00:12:58.838Z
+  last_success_at: 2026-11-29T00:12:58.838Z
+  status: success
+  items_created: 7
+  pipeline: agent-pipeline
